@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Thelovergirl
 - 👀 I’m interested in building a java based applications 
-- 🌱 I’m currently learning Computer Science in general
+- 🌱 I’m a Computer science graduate
 - 💞️ I’m looking to collaborate on projects where we bulding web application
 - 📫 How to reach me, Feel free to connect with me on linkedIn https://www.linkedin.com/in/shyleen-raza-80309b260?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app
 - 😄 Pronouns: She/Her
